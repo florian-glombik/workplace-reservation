@@ -35,8 +35,7 @@ type Server struct {
 func NewServer(database *sql.DB) *Server {
 	JwtTokenGeneratorSecretKey, isSet := os.LookupEnv(EnvJwtTokenGeneratorSecretKey)
 	if !isSet {
-		errorString, _ := fmt.Printf("Environment variable is not set: %d", EnvJwtTokenGeneratorSecretKey)
-		panic(errorString)
+		panic(fmt.Sprintf("Environment variable is not set: %s", EnvJwtTokenGeneratorSecretKey))
 	}
 	tokenGenerator, err := token.NewJWTGenerator(JwtTokenGeneratorSecretKey)
 	if err != nil {

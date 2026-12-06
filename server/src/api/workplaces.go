@@ -221,7 +221,7 @@ func getWorkplaceReservations(server *Server, context *gin.Context, workplace db
 			ReservedWorkplaceID: singleReservation.ReservedWorkplaceID,
 			Username:            singleReservation.Username,
 			Email: sql.NullString{
-				singleReservation.Email, true,
+				String: singleReservation.Email, Valid: true,
 			},
 		})
 	}
