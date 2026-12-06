@@ -2,6 +2,7 @@
 
 > [!WARNING]
 > **This project is not maintained anymore and has been archived.**
+> workplace-reservation was a small, self-hostable desk booking tool for shared offices: employees reserve a desk with one click, and admins manage offices, workplaces and users.
 > It was written before AI coding assistants like Claude were around. Today, most people will probably build a tool like this with Claude instead of relying on an existing open source solution. The last release is [1.0.5](https://github.com/florian-glombik/workplace-reservation/releases/tag/1.0.5).
 >
 > - :star: **Would you like to see updates?** Star the repository, in case there is demand we will find a solution to maintain the project.
@@ -29,15 +30,39 @@ These habits led to the problem that we had days on which the office was empty a
 
 ## Demo
 
-Test the features with the [live-demo](https://workplace-reservation.florian-glombik.de/)! 
-
-_As I am using the [Oracle Cloud Free Tier](https://www.oracle.com/de/cloud/free/) to deploy the live demo, the live demo might eventually be unavailable._
+_These screenshots were taken from the live demo shortly before it was shut down._
 
 ### Normal User
-![Workplace Reservation Demo Screenshot](workplace-reservation-demo-recording.gif)
+The weekly overview shows which desks are free and who is in the office on which day. A desk is reserved or cancelled with a single click.
+
+![Weekly overview for a normal user](screenshots/calendar-user.png)
+
+Reserving and cancelling desks, then setting up a recurring reservation:
+
+![Normal user demo](screenshots/demo-user.gif)
 
 ### Admin User
-![Workplace Reservation Demo Screenshot](workplace-reservation-demo-recording-admin.gif)
+Admins can reserve desks on behalf of any user, grant or revoke access for new accounts and manage offices and their workplaces.
+
+![Weekly overview for an admin](screenshots/calendar-admin.png)
+
+Granting access to new users, creating an office with workplaces and reserving desks for other users:
+
+![Admin user demo](screenshots/demo-admin.gif)
+
+<details>
+<summary>More screenshots</summary>
+
+#### Recurring reservations
+![Recurring reservations](screenshots/recurring-reservations.png)
+
+#### User management
+![User management](screenshots/admin-user-management.png)
+
+#### Offices & workplaces
+![Editing an office and its workplaces](screenshots/admin-offices-workplaces.png)
+
+</details>
 
 ## Get Started (~15 min)
 
