@@ -5,7 +5,7 @@
 > workplace-reservation was a small, self-hostable desk booking tool for shared offices: employees reserve a desk with one click, and admins manage offices, workplaces and users.
 > It was written before AI coding assistants like Claude were around. Today, most people will probably build a tool like this with Claude instead of relying on an existing open source solution. The last release is [1.0.5](https://github.com/florian-glombik/workplace-reservation/releases/tag/1.0.5).
 >
-> - :star: **Would you like to see updates?** Star the repository, in case there is demand we will find a solution to maintain the project.
+> - :fork_and_knife: **Would you like to keep using or extending it?** Feel free to fork it.
 
 ## Motivation
 When working in a start-up with a shared office, meaning there were no fixed working places, we relied on calendar entries to coordinate office utilization. However, this did not work out well due to the following reasons:
